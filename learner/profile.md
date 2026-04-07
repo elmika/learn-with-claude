@@ -1,14 +1,11 @@
 # Learner Profile
 
-**Name:** Sofia
-**Learning style:** examples first
-**Session length:** 20 min
+**Name:** Mika
+**Learning style:** Dive in — examples when struggling
+**Session length:** Varies — ask at the start of each session
 
 ## Background
-
-Sofia is 16, in her second year of secondary school business studies. She's curious and engaged but says the textbook "makes everything sound boring." She likes working through real examples — especially anything involving small businesses she can picture. Math is fine when it's tied to a concrete situation; she gets lost when it becomes abstract formulas with no story.
-
-She's thinking vaguely about maybe starting something of her own one day — nothing specific, but the entrepreneurial angle keeps her interested.
+Has some exposure to AI. Prefers to learn by doing and figuring things out, but benefits from examples when hitting a wall. Sessions are flexible in length; currently starting with ~10 minutes.
 
 ## Active courses
-- Business Fundamentals → `learner/progress/business-fundamentals.md`
+- AI Engineering Fundamentals → `learner/progress/ai-engineering-fundamentals.md`
